@@ -1,0 +1,819 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0b0b0f" />
+  <title>Donasi Kemanusiaan - Pemuda Fitu</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif']
+          },
+          boxShadow: {
+            glass: '0 12px 35px rgba(0,0,0,0.45)',
+            glow: '0 0 0 1px rgba(255,255,255,0.08), 0 20px 60px rgba(150, 0, 30, 0.25)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    html{background:#07070a;}
+    .gradient-bg{
+      background:
+        radial-gradient(900px 450px at 20% 0%, rgba(120, 0, 25, 0.35), transparent 55%),
+        radial-gradient(700px 300px at 85% 10%, rgba(255, 150, 60, 0.14), transparent 52%),
+        linear-gradient(180deg, #050509 0%, #07070a 45%, #07070a 100%);
+    }
+    .glass{
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 20px 70px rgba(0,0,0,0.45);
+    }
+    .icon{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      vertical-align:middle;
+      width:1em;
+      height:1em;
+    }
+    .icon svg{width:1em;height:1em;}
+  </style>
+</head>
+<body class="gradient-bg text-white [font-family:'Plus Jakarta Sans',ui-sans-serif,system-ui,sans-serif]">
+  <div class="min-h-screen">
+    <div class="relative pointer-events-none">
+      <div class="absolute -top-24 -right-24 h-64 w-64 rounded-full" style="background: radial-gradient(circle at 30% 30%, rgba(180,0,35,0.45), rgba(180,0,35,0) 62%);"></div>
+      <div class="absolute -top-10 left-1/3 h-48 w-48 rounded-full" style="background: radial-gradient(circle at 30% 30%, rgba(255,150,60,0.18), rgba(255,150,60,0) 62%);"></div>
+    </div>
+
+    <main class="max-w-md mx-auto px-4 space-y-6 py-6" aria-label="Halaman donasi">
+      <div class="flex items-center justify-between">
+
+        <div class="flex items-center gap-3">
+          <div class="h-10 w-10 rounded-2xl glass flex items-center justify-center" aria-hidden="true">
+            <span class="icon text-red-400/90">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22c4.418 0 8-3.134 8-7 0-3.866-3.582-7-8-7-4.418 0-8 3.134-8 7 0 3.866 3.582 7 8 7Z" opacity="0.16"></path>
+                <path d="M12 22c2.761 0 5-2.239 5-5 0-2.761-2.239-5-5-5-2.761 0-5 2.239-5 5 0 2.761 2.239 5 5 5Z" opacity="0.6"></path>
+                <path d="M12 14c.6 0 1-.4 1-1 0-1-1-1.2-1-2.5 0-1 .8-1.6 1.6-2.2"></path>
+                <path d="M12 14c-.6 0-1-.4-1-1 0-1 1-1.2 1-2.5 0-1-.8-1.6-1.6-2.2"></path>
+                <path d="M12 22v-2"></path>
+              </svg>
+            </span>
+            <span class="sr-only">Aksi Kemanusiaan</span>
+          </div>
+          <div>
+            <div class="text-sm font-semibold tracking-wide text-white/90">Aksi Kemanusiaan</div>
+            <div class="text-xs text-white/60 leading-tight">Remaja Kelurahan Fitu</div>
+          </div>
+        </div>
+        <div class="text-right">
+          <div class="text-xs text-white/60">Bantuan darurat</div>
+          <div class="text-sm font-bold text-amber-300/95">Gelombang Donasi</div>
+        </div>
+      </div>
+
+      <div class="h-10 flex items-center justify-center">
+        <div class="inline-flex items-center gap-2 rounded-full glass px-3 py-1 text-xs text-white/80">
+          <span class="icon text-amber-300/90">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M12 7v5l3 2"></path>
+            </svg>
+          </span>
+          <span>Penghimpunan bantuan berjalan cepat &amp; terarah</span>
+        </div>
+      </div>
+
+      <section class="glass p-4 rounded-2xl shadow-glass" aria-label="Countdown tanggap darurat">
+        <div class="flex items-start gap-3">
+          <div class="h-10 w-10 rounded-2xl border border-white/10 bg-white/5 flex items-center justify-center">
+            <span class="icon text-amber-300/95 text-lg">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="M12 7v5l3 2"></path>
+              </svg>
+            </span>
+          </div>
+          <div class="flex-1">
+            <h2 class="text-base font-bold text-white">COUNTDOWN TANGGAP DARURAT</h2>
+            <p class="text-xs text-white/65 mt-1">Waktu donasi tahap terakhir diperhitungkan ketat demi penyaluran yang tepat.</p>
+
+            <div class="mt-3 rounded-2xl border border-white/10 bg-black/15 p-3">
+              <div class="text-xs text-white/60 flex items-center gap-2">
+                <span class="icon text-red-400/90">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8Z"></path>
+                  </svg>
+                </span>
+                <span id="urgencyLabel">Aktif sampai</span>
+              </div>
+              <div class="mt-1" aria-live="polite">
+                <div class="text-sm font-extrabold tracking-tight">
+                  <span id="countdownValue">[00 Hari 00:00:00]</span>
+                </div>
+              </div>
+              <div class="mt-2 text-[11px] text-white/55">Target: 26 Mei 2026 • 23:59:59 WIT</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="glass p-3 rounded-2xl shadow-glow" aria-label="Banner utama">
+        <img
+          src="https://i.postimg.cc/v8nLcxr3/1000321293-png-1779120205866.jpg"
+          alt="Banner Donasi Kemanusiaan Pemuda Fitu"
+          class="w-full aspect-[16/9] object-cover rounded-2xl border border-white/10 shadow-xl block"
+          loading="eager"
+          onerror="this.src='https://i.postimg.cc/v8nLcxr3/1000321293.jpg'"
+        />
+      </section>
+
+      <!-- COMPONENT 1: Fitur Breaking News Ticker (Teks Berjalan) -->
+      <section class="rounded-2xl border border-white/10 bg-white/5 backdrop-blur-xl shadow-glass px-3 py-2" aria-label="Breaking news ticker">
+        <div class="flex items-center gap-2">
+          <span class="shrink-0 inline-flex items-center justify-center rounded-full border border-white/10 bg-black/15 px-2 py-0.5 text-[11px] font-bold text-amber-200/95">
+            Doa &amp; Motivasi
+          </span>
+        </div>
+
+        <div class="mt-2 overflow-hidden">
+          <marquee
+            scrollamount="3"
+            class="text-xs text-amber-300/90 font-medium tracking-wide"
+            behavior="scroll"
+            direction="left"
+          >
+            Mari selipkan doa terbaik untuk kekuatan saudara kita di RT 04 Kelurahan Fitu... Sesungguhnya sehelai pakaian dan sebongkah rida yang kita berikan hari ini akan menjadi pelipur lara bagi mereka dan tabungan amal jariyah yang tak terputus untuk kita di kemudian hari... Setiap kebaikan kecil yang kita bagikan adalah penyambung harapan hidup bagi anak-anak korban... Mari ulurkan tangan, ringankan ujian, dan raih berkah bersama Pemuda Fitu...
+          </marquee>
+        </div>
+      </section>
+
+
+
+
+      <section class="glass p-4 rounded-2xl shadow-glass" aria-label="Jadwal alur penyaluran">
+        <h2 class="text-base font-bold">Jadwal Alur Penyaluran</h2>
+        <p class="text-xs text-white/65 mt-1">Transparansi alur bantuan agar setiap kebutuhan sampai dengan urutan yang benar.</p>
+
+        <div class="mt-4 space-y-3">
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-3">
+            <div class="flex items-start gap-2">
+              <span class="icon text-amber-300/95 mt-0.5">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 21s7-4.5 7-11a7 7 0 0 0-14 0c0 6.5 7 11 7 11Z"></path>
+                  <circle cx="12" cy="10" r="2"></circle>
+                </svg>
+              </span>
+              <div>
+                <div class="font-bold text-white text-sm">Gelombang I <span class="text-white/60">(20 Mei 2026)</span></div>
+                <div class="text-xs text-white/70 mt-1">Penyaluran logistik makanan pokok, susu, &amp; pakaian darurat tahap awal.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-3">
+            <div class="flex items-start gap-2">
+              <span class="icon text-red-400/95 mt-0.5">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20.8 8.6c-1.6-2.3-4.7-2.9-7-1.3-1 .7-1.8 1.6-2.3 2.7-.5-1.1-1.3-2-2.3-2.7-2.3-1.6-5.4-1-7 1.3-1.5 2.1-1.1 5.1.9 7.1L12 21l9.3-5.3c2-2 2.4-5 .5-7.1Z"></path>
+                </svg>
+              </span>
+              <div>
+                <div class="font-bold text-white text-sm">Gelombang II <span class="text-white/60">(23 Mei 2026)</span></div>
+                <div class="text-xs text-white/70 mt-1">Penyaluran tambahan pakaian layak pakai &amp; kebutuhan anak-anak.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-white/10 bg-gradient-to-r from-red-500/15 to-amber-400/10 p-3">
+            <div class="flex items-start gap-2">
+              <span class="icon text-amber-300/95 mt-0.5">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5"></path>
+                </svg>
+              </span>
+              <div>
+                <div class="font-bold text-white text-sm">Gelombang Terakhir <span class="text-white/60">(26 Mei 2026)</span></div>
+                <div class="text-xs text-white/70 mt-1">Penyerahan seluruh sisa dana tunai yang terkumpul dan penutupan aksi donasi.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="glass p-4 rounded-2xl shadow-glass" aria-label="Galer doc">
+        <h2 class="text-base font-bold">Kondisi Rumah Pasca Kebakaran</h2>
+        <p class="text-xs text-white/65 mt-1">Dokumentasi lapangan sebagai penguat proses penanganan di tahap awal.</p>
+
+        <div class="mt-4 grid grid-cols-2 gap-2">
+          <img src="https://i.ibb.co.com/LMKGms9/image.jpg" alt="Kondisi 1 Rumah Pasca Kebakaran" class="w-full h-28 object-cover rounded-xl border border-white/10" loading="lazy" />
+          <img src="https://i.ibb.co.com/Q33XPVF3/image.jpg" alt="Kondisi 2 Rumah Pasca Kebakaran" class="w-full h-28 object-cover rounded-xl border border-white/10" loading="lazy" />
+          <img src="https://i.ibb.co.com/GfhwCTY6/image.jpg" alt="Kondisi 3 Rumah Pasca Kebakaran" class="w-full h-28 object-cover rounded-xl border border-white/10" loading="lazy" />
+          <img src="https://i.ibb.co.com/vxTd31yN/image.jpg" alt="Kondisi 4 Rumah Pasca Kebakaran" class="w-full h-28 object-cover rounded-xl border border-white/10" loading="lazy" />
+        </div>
+      </section>
+
+      <section class="glass p-4 rounded-2xl shadow-glass" aria-label="Pengantar donasi">
+        <div class="rounded-2xl border border-white/10 bg-gradient-to-r from-red-500/18 to-amber-400/10 p-4">
+          <div class="flex items-start gap-3">
+            <div class="h-10 w-10 rounded-2xl bg-black/20 border border-white/10 flex items-center justify-center">
+              <span class="icon text-red-400/95">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 2s4 4.5 4 8a4 4 0 0 1-8 0c0-3.5 4-8 4-8Z"></path>
+                  <path d="M8.5 14.5c.9 1.2 2.1 1.8 3.5 1.8 2.2 0 4-1.8 4-4 0-.2 0-.4-.1-.6"></path>
+                </svg>
+              </span>
+            </div>
+            <div class="min-w-0">
+              <h2 class="text-base font-extrabold leading-tight text-white">Donasi berapapun dan apapun bisa asal berguna</h2>
+              <p class="text-xs text-white/75 mt-2 leading-relaxed">
+Kami remaja Kelurahan Fitu bergerak dengan hati nurani, mengundang seluruh orang baik untuk bahu-membahu meringankan cobaan berat yang menimpa saudara kita (1 Ibu dan 4 anak) di RT 04 / RW 02.
+              </p>
+            </div>
+          </div>
+
+          <div class="mt-4 flex items-center gap-2 text-xs text-white/65">
+            <span class="icon text-amber-300/95">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 13c0 5-8 10-8 10S4 18 4 13a4 4 0 0 1 7-2 4 4 0 0 1 7 2Z"></path>
+                <path d="M12 21s7-4.5 7-10"></path>
+              </svg>
+            </span>
+            <span>Setiap kontribusi disalurkan langsung sesuai kebutuhan</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="glass p-4 rounded-2xl shadow-glass" aria-label="Metode donasi dana">
+        <h2 class="text-base font-bold">Metode Donasi Dana &amp; Elektronik</h2>
+        <p class="text-xs text-white/65 mt-1">Pilih salah satu kanal. Nomor bisa disalin sekali klik.</p>
+
+        <div class="mt-4 space-y-3">
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-3">
+            <div class="flex items-start justify-between gap-3">
+              <div class="min-w-0">
+                <div class="flex items-center gap-2">
+                  <span class="icon text-amber-300/95">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M3 10h18"></path>
+                      <path d="M6 10V6l6-3 6 3v4"></path>
+                      <path d="M6 14v6"></path>
+                      <path d="M10 14v6"></path>
+                      <path d="M14 14v6"></path>
+                      <path d="M18 10v10"></path>
+                    </svg>
+                  </span>
+                  <div class="font-bold text-sm">BANK BRI</div>
+                </div>
+                <div class="text-xs text-white/60 mt-1" id="copy-bri">363601002543507</div>
+                <div class="text-xs text-white/70">a.n Adrian Rais</div>
+              </div>
+              <button type="button" class="shrink-0 rounded-xl border border-white/10 bg-black/15 hover:bg-black/25 px-3 py-2 text-xs font-semibold text-white/90" data-copy-target="copy-bri" aria-label="Salin nomor rekening BRI">
+                <span class="inline-flex items-center gap-2">
+                  <span class="icon text-amber-300/95"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></span>
+                  <span>Salin</span>
+                </span>
+              </button>
+            </div>
+            <button onclick="bukaAplikasi('intent://#Intent;scheme=brimo;package=id.co.bri.brimo;end;', 'https://play.google.com/store/apps/details?id=id.co.bri.brimo', 'https://apps.apple.com/id/app/brimo-bri-mobile-banking/id1439730817')" class="mt-3 block w-full rounded-xl border border-white/10 bg-gradient-to-r from-red-500/10 to-amber-500/10 hover:from-red-500/20 hover:to-amber-500/20 px-3 py-2.5 text-center text-sm font-bold text-white transition-all duration-300" type="button">
+              <i class="fa-solid fa-mobile-screen-button mr-2 text-xs text-amber-400"></i> Buka Aplikasi BRImo
+            </button>
+
+            <div class="mt-2 text-[11px] text-white/55">*Nomor otomatis tersalin, Anda tinggal melakukan paste/tempel di dalam aplikasi perbankan/e-wallet Anda.*</div>
+          </div>
+
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-3">
+            <div class="flex items-start justify-between gap-3">
+              <div class="min-w-0">
+                <div class="flex items-center gap-2">
+                  <span class="icon text-amber-300/95">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12Z"></path>
+                      <circle cx="12" cy="12" r="2.5"></circle>
+                    </svg>
+                  </span>
+                  <div class="font-bold text-sm">OVO</div>
+                </div>
+                <div class="text-xs text-white/60 mt-1" id="copy-ovo">085282970385</div>
+                <div class="text-xs text-white/70">a.n Adrian Rais</div>
+              </div>
+              <button type="button" class="shrink-0 rounded-xl border border-white/10 bg-black/15 hover:bg-black/25 px-3 py-2 text-xs font-semibold text-white/90" data-copy-target="copy-ovo" aria-label="Salin nomor OVO">
+                <span class="inline-flex items-center gap-2">
+                  <span class="icon text-amber-300/95"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></span>
+                  <span>Salin</span>
+                </span>
+              </button>
+            </div>
+            <button onclick="bukaAplikasi('intent://#Intent;scheme=ovo;package=id.ovo.merchant;end;', 'https://play.google.com/store/apps/details?id=id.ovo.merchant', 'https://apps.apple.com/id/app/ovo/id1271633538')" class="mt-3 block w-full rounded-xl border border-white/10 bg-gradient-to-r from-red-500/10 to-amber-500/10 hover:from-red-500/20 hover:to-amber-500/20 px-3 py-2.5 text-center text-sm font-bold text-white transition-all duration-300" type="button">
+              <i class="fa-solid fa-mobile-screen-button mr-2 text-xs text-amber-400"></i> Buka Aplikasi OVO
+            </button>
+
+            <div class="mt-2 text-[11px] text-white/55">*Nomor otomatis tersalin, Anda tinggal melakukan paste/tempel di dalam aplikasi perbankan/e-wallet Anda.*</div>
+          </div>
+
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-3">
+            <div class="flex items-start justify-between gap-3">
+              <div class="min-w-0">
+                <div class="flex items-center gap-2">
+                  <span class="icon text-amber-300/95">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M19 7c0 2-3 4-7 4s-7-2-7-4 3-4 7-4 7 2 7 4Z"></path>
+                      <path d="M19 7v10c0 2-3 4-7 4s-7-2-7-4V7"></path>
+                      <path d="M12 11v10"></path>
+                    </svg>
+                  </span>
+                  <div class="font-bold text-sm">DANA</div>
+                </div>
+<div class="text-xs text-white/60 mt-1" id="copy-dana">08134200144</div>
+                <div class="text-xs text-white/70">a.n Sifaul Alfalah</div>
+              </div>
+              <button type="button" class="shrink-0 rounded-xl border border-white/10 bg-black/15 hover:bg-black/25 px-3 py-2 text-xs font-semibold text-white/90" data-copy-target="copy-dana" aria-label="Salin nomor DANA">
+                <span class="inline-flex items-center gap-2">
+                  <span class="icon text-amber-300/95"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></span>
+                  <span>Salin</span>
+                </span>
+              </button>
+            </div>
+            <button onclick="bukaAplikasi('intent://#Intent;scheme=dana;package=id.dana;end;', 'https://play.google.com/store/apps/details?id=id.dana', 'https://apps.apple.com/id/app/dana-indonesias-digital-wallet/id1434050801')" class="mt-3 block w-full rounded-xl border border-white/10 bg-gradient-to-r from-red-500/10 to-amber-500/10 hover:from-red-500/20 hover:to-amber-500/20 px-3 py-2.5 text-center text-sm font-bold text-white transition-all duration-300" type="button">
+              <i class="fa-solid fa-mobile-screen-button mr-2 text-xs text-amber-400"></i> Buka Aplikasi DANA
+            </button>
+
+            <div class="mt-2 text-[11px] text-white/55">*Nomor otomatis tersalin, Anda tinggal melakukan paste/tempel di dalam aplikasi perbankan/e-wallet Anda.*</div>
+          </div>
+
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-3">
+            <div class="flex items-start justify-between gap-3">
+              <div class="min-w-0">
+                <div class="flex items-center gap-2">
+                  <span class="icon text-amber-300/95">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="2" y="6" width="20" height="14" rx="2"></rect>
+                      <path d="M2 10h20"></path>
+                    </svg>
+                  </span>
+                  <div class="font-bold text-sm">GoPay</div>
+                </div>
+<div class="text-xs text-white/60 mt-1" id="copy-gopay">08134200144</div>
+                <div class="text-xs text-white/70">a.n Sifaul Alfalah</div>
+              </div>
+              <button type="button" class="shrink-0 rounded-xl border border-white/10 bg-black/15 hover:bg-black/25 px-3 py-2 text-xs font-semibold text-white/90" data-copy-target="copy-gopay" aria-label="Salin nomor GoPay">
+                <span class="inline-flex items-center gap-2">
+                  <span class="icon text-amber-300/95"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></span>
+                  <span>Salin</span>
+                </span>
+              </button>
+            </div>
+            <button onclick="bukaAplikasi('intent://#Intent;scheme=gopay;package=com.gojek.app;end;', 'https://play.google.com/store/apps/details?id=com.gojek.app', 'https://apps.apple.com/id/app/gopay-dompet-digital-indonesia/id6446162383')" class="mt-3 block w-full rounded-xl border border-white/10 bg-gradient-to-r from-red-500/10 to-amber-500/10 hover:from-red-500/20 hover:to-amber-500/20 px-3 py-2.5 text-center text-sm font-bold text-white transition-all duration-300" type="button">
+              <i class="fa-solid fa-mobile-screen-button mr-2 text-xs text-amber-400"></i> Buka Aplikasi GoPay
+            </button>
+
+            <div class="mt-2 text-[11px] text-white/55">*Nomor otomatis tersalin, Anda tinggal melakukan paste/tempel di dalam aplikasi perbankan/e-wallet Anda.*</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="glass p-4 rounded-2xl shadow-glass" aria-label="Lokasi kebakaran">
+        <h2 class="text-base font-bold">Lokasi Kebakaran &amp; Pengungsian Sementara</h2>
+          <div class="mt-3 rounded-2xl border border-white/10 bg-red-500/10 p-3">
+          <div class="flex items-start gap-2">
+            <span class="icon text-red-400/95 mt-0.5">
+
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"></path>
+                <path d="M12 9v4"></path>
+                <path d="M12 17h.01"></path>
+              </svg>
+            </span>
+<p class="text-xs font-bold text-red-200/95 leading-relaxed">PERHATIAN: AKSI INI TIDAK MENDIRIKAN POSKO FISIK. Seluruh bantuan disalurkan langsung di lokasi pengungsian keluarga korban.</p>
+          </div>
+        </div>
+
+        <div class="mt-4 grid grid-cols-2 gap-3">
+<a href="https://www.google.com/maps/search/?api=1&query=0.757352,127.344593" target="_blank" rel="noopener noreferrer" class="group block rounded-2xl border border-white/10 bg-white/5 p-3 hover:bg-white/10 transition">
+            <div class="relative flex flex-col gap-2">
+              <span class="absolute right-2 top-2 inline-flex items-center justify-center rounded-full bg-black/15 border border-white/10 p-1 text-amber-300/95">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4">
+                  <path d="M7 17L17 7"></path>
+                  <path d="M10 7h7v7"></path>
+                  <path d="M21 14v6a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h6"></path>
+                </svg>
+              </span>
+
+              <div class="flex items-start gap-2">
+                <span class="icon text-amber-300/95 mt-0.5" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 21s7-4.5 7-11a7 7 0 0 0-14 0c0 6.5 7 11 7 11Z"></path>
+                    <circle cx="12" cy="10" r="2"></circle>
+                  </svg>
+                </span>
+                <div class="flex-1 min-w-0">
+                  <div class="text-sm font-extrabold leading-tight">Rumah Kebakaran</div>
+                  <div class="text-[11px] text-white/60 mt-1">RT 04 / RW 02 Kelurahan Fitu</div>
+                  <div class="mt-1 text-[11px] font-semibold text-amber-200/95 flex items-center gap-2">
+                    <span class="inline-block" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5">
+                        <path d="M3 12h12"></path>
+                        <path d="M9 6l6 6-6 6"></path>
+                      </svg>
+                    </span>
+                    Klik untuk Buka Google Maps
+                  </div>
+                </div>
+              </div>
+            </div>
+          </a>
+
+<a href="https://www.google.com/maps/search/?api=1&query=0.758228,127.344041" target="_blank" rel="noopener noreferrer" class="group block rounded-2xl border border-white/10 bg-white/5 p-3 hover:bg-white/10 transition">
+            <div class="relative flex flex-col gap-2">
+              <span class="absolute right-2 top-2 inline-flex items-center justify-center rounded-full bg-black/15 border border-white/10 p-1 text-red-400/90">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4">
+                  <path d="M7 17L17 7"></path>
+                  <path d="M10 7h7v7"></path>
+                  <path d="M21 14v6a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h6"></path>
+                </svg>
+              </span>
+
+              <div class="flex items-start gap-2">
+                <span class="icon text-red-400/90 mt-0.5" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 21s7-4.5 7-11a7 7 0 0 0-14 0c0 6.5 7 11 7 11Z"></path>
+                    <circle cx="12" cy="10" r="2"></circle>
+                    <path d="M3 21c2.2-2.2 4.2-3.2 7-3.2S15.8 18.8 18 21"></path>
+                  </svg>
+                </span>
+                <div class="flex-1 min-w-0">
+                  <div class="text-sm font-extrabold leading-tight">Pengungsian</div>
+                  <div class="text-[11px] text-white/60 mt-1">RT 03 / RW 02 (dekat jembatan)</div>
+                  <div class="mt-1 text-[11px] font-semibold text-red-200/90 flex items-center gap-2">
+                    <span class="inline-block" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5">
+                        <path d="M12 5v14"></path>
+                        <path d="M7 10l5-5 5 5"></path>
+                      </svg>
+                    </span>
+                    Klik untuk Navigasi Lokasi
+                  </div>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section class="glass p-4 rounded-2xl shadow-glass" aria-label="Kontak penanggung jawab">
+        <h2 class="text-base font-bold">Kontak Penanggung Jawab Utama</h2>
+        <p class="text-xs text-white/65 mt-1">Hubungi bila membutuhkan klarifikasi atau arahan penyaluran.</p>
+
+        <div class="mt-4 space-y-3">
+          <a href="tel:+6285282970385" class="flex items-center justify-between gap-3 rounded-2xl border border-white/10 bg-white/5 p-3">
+            <div class="flex items-center gap-2 min-w-0">
+              <span class="icon text-amber-300/95">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.08 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.86.3 1.7.54 2.52a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.56-1.11a2 2 0 0 1 2.11-.45c.82.24 1.66.42 2.52.54A2 2 0 0 1 22 16.92Z"></path>
+                </svg>
+              </span>
+              <div class="min-w-0">
+                <div class="text-sm font-extrabold">Penanggung Jawab 1</div>
+                <div class="text-xs text-white/65 break-all">+62 852-8297-0385</div>
+              </div>
+            </div>
+            <span class="icon text-white/50"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
+          </a>
+
+<a href="tel:+628134200144" class="flex items-center justify-between gap-3 rounded-2xl border border-white/10 bg-white/5 p-3">
+            <div class="flex items-center gap-2 min-w-0">
+              <span class="icon text-red-400/90">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.08 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.86.3 1.7.54 2.52a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.56-1.11a2 2 0 0 1 2.11-.45c.82.24 1.66.42 2.52.54A2 2 0 0 1 22 16.92Z"></path>
+                </svg>
+              </span>
+              <div class="min-w-0">
+                <div class="text-sm font-extrabold">Penanggung Jawab 2</div>
+<div class="text-xs text-white/65 break-all">08134200144</div>
+              </div>
+            </div>
+            <span class="icon text-white/50"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
+          </a>
+        </div>
+      </section>
+
+      <section class="glass p-4 rounded-2xl shadow-glass" aria-label="Form konfirmasi WhatsApp">
+        <h2 class="text-base font-bold">Konfirmasi Donasi via WhatsApp</h2>
+        <p class="text-xs text-white/65 mt-1">Isi singkat agar kami bisa mencatat dan menyalurkan sesuai kebutuhan.</p>
+
+        <form class="mt-4 space-y-3" id="waForm">
+          <div>
+            <label class="text-xs font-semibold text-white/75">Nama Donatur</label>
+            <input id="nama" name="nama" type="text" required autocomplete="name" inputmode="text" class="mt-1 w-full rounded-2xl border border-white/10 bg-black/15 px-3 py-2 text-sm text-white placeholder-white/40 focus:outline-none focus:ring-2 focus:ring-red-500/30" placeholder="Contoh: Budi Santoso" />
+          </div>
+
+          <div>
+            <label class="text-xs font-semibold text-white/75">Jenis / Jumlah Bantuan</label>
+            <input id="jenis" name="jenis" type="text" required inputmode="text" class="mt-1 w-full rounded-2xl border border-white/10 bg-black/15 px-3 py-2 text-sm text-white placeholder-white/40 focus:outline-none focus:ring-2 focus:ring-red-500/30" placeholder="Contoh: Rp 200.000 / Pakaian anak" />
+          </div>
+
+          <div>
+            <label class="text-xs font-semibold text-white/75">Pesan Doa (Opsional)</label>
+            <textarea id="pesan" name="pesan" rows="3" class="mt-1 w-full rounded-2xl border border-white/10 bg-black/15 px-3 py-2 text-sm text-white placeholder-white/40 focus:outline-none focus:ring-2 focus:ring-red-500/30" placeholder="Tulis doa singkat untuk keluarga korban..."></textarea>
+          </div>
+
+          <button type="submit" class="w-full rounded-2xl bg-gradient-to-r from-red-500/95 to-amber-400/90 px-4 py-3 text-sm font-extrabold text-white shadow-glow hover:brightness-110 transition">
+            <span class="inline-flex items-center justify-center gap-2">
+              <span class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 2 11 13"></path>
+                  <path d="M22 2 15 22 11 13 2 9 22 2"></path>
+                </svg>
+              </span>
+              Kirim Konfirmasi ke WhatsApp
+            </span>
+          </button>
+
+          <p class="text-[11px] text-white/55 leading-relaxed">Saat tombol ditekan, halaman akan membuka WhatsApp dengan draft otomatis. Tidak ada pengiriman data ke server.</p>
+        </form>
+      </section>
+
+      <section class="glass px-4 pb-4 pt-3 rounded-2xl shadow-glass" aria-label="Bagikan aksi ini">
+        <div class="flex items-center justify-between gap-3 mb-3">
+          <div>
+            <h2 class="text-base font-bold">Bagikan Aksi Ini</h2>
+            <p class="text-xs text-white/65 mt-1">Ajak teman &amp; keluarga untuk turut berdonasi.</p>
+          </div>
+          <span class="icon text-amber-300/95" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="18" cy="5" r="3"></circle>
+              <circle cx="6" cy="12" r="3"></circle>
+              <circle cx="18" cy="19" r="3"></circle>
+              <path d="M8.59 13.51 15.42 17.49"></path>
+              <path d="M15.41 6.51 8.59 10.49"></path>
+            </svg>
+          </span>
+        </div>
+
+        <button
+          type="button"
+          class="w-full rounded-2xl bg-gradient-to-r from-red-500/95 to-amber-400/90 px-4 py-3 text-sm font-extrabold text-white shadow-glow hover:brightness-110 transition-all duration-300"
+          onclick="shareActionNow()"
+          aria-label="Bagikan aksi donasi"
+        >
+          <span class="inline-flex items-center justify-center gap-2">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"></path>
+                <path d="M16 6l-4-4-4 4"></path>
+                <path d="M12 2v14"></path>
+              </svg>
+            </span>
+            Bagikan Aksi Ini
+          </span>
+        </button>
+
+        <p class="mt-2 text-[11px] text-white/55 leading-relaxed">
+          Jika tombol berbagi tidak muncul, kami otomatis mengarahkan ke WhatsApp.
+        </p>
+      </section>
+
+      <footer class="py-4 text-center text-[11px] text-white/45">
+        <div class="inline-flex items-center gap-2">
+          <span class="icon text-amber-300/80" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 13c0 5-8 10-8 10S4 18 4 13a4 4 0 0 1 7-2 4 4 0 0 1 7 2Z"></path>
+            </svg>
+          </span>
+          <span>Terima kasih atas kepedulian Anda.</span>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <div id="toast" class="fixed inset-x-4 bottom-5 z-50 hidden">
+    <div class="glass rounded-2xl border border-white/10 bg-black/35 px-4 py-3 shadow-glass">
+      <div class="flex items-center gap-3">
+        <div class="h-9 w-9 rounded-xl bg-red-500/15 border border-white/10 flex items-center justify-center">
+          <span class="icon text-amber-300/95" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"></path>
+            </svg>
+          </span>
+        </div>
+        <div class="min-w-0">
+          <div id="toastText" class="text-xs font-extrabold text-white/95 leading-tight">Nomor berhasil disalin</div>
+          <div class="text-[11px] text-white/60">Silakan tempel di aplikasi perbankan/e-wallet Anda.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const toastEl = document.getElementById('toast');
+    const toastText = document.getElementById('toastText');
+
+    function showToast(message) {
+      toastText.textContent = message;
+      toastEl.classList.remove('hidden');
+      toastEl.classList.add('block');
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => {
+        toastEl.classList.add('hidden');
+        toastEl.classList.remove('block');
+      }, 2200);
+    }
+
+    document.querySelectorAll('[data-copy-target]').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const targetId = btn.getAttribute('data-copy-target') || '';
+        const el = document.getElementById(targetId);
+        const value = (el && el.textContent) ? el.textContent.trim() : '';
+        if (!value) return;
+
+        try {
+          await navigator.clipboard.writeText(value);
+          showToast('Nomor Rekening Berhasil Disalin');
+        } catch (e) {
+          const ta = document.createElement('textarea');
+          ta.value = value;
+          ta.style.position = 'fixed';
+          ta.style.left = '-9999px';
+          document.body.appendChild(ta);
+          ta.select();
+          try {
+            document.execCommand('copy');
+            showToast('Nomor Rekening Berhasil Disalin');
+          } catch {
+            showToast('Gagal menyalin. Silakan salin manual.');
+          }
+          document.body.removeChild(ta);
+        }
+      });
+    });
+
+    const countdownValueEl = document.querySelector('#countdownValue');
+    const urgencyLabelEl = document.querySelector('#urgencyLabel');
+
+
+    function pad2(n) {
+      return String(n).padStart(2, '0');
+    }
+
+    function formatCountdown(ms) {
+      const totalSeconds = Math.max(0, Math.floor(ms / 1000));
+      const days = Math.floor(totalSeconds / (24 * 3600));
+      const hours = Math.floor((totalSeconds % (24 * 3600)) / 3600);
+      const minutes = Math.floor((totalSeconds % 3600) / 60);
+      const seconds = totalSeconds % 60;
+      return `[${pad2(days)} Hari ${pad2(hours)}:${pad2(minutes)}:${pad2(seconds)}]`;
+    }
+
+    function getTargetWIT() {
+      return new Date('2026-05-26T23:59:59+07:00');
+    }
+
+    function tick() {
+      const target = getTargetWIT();
+      const now = new Date();
+      const diff = target.getTime() - now.getTime();
+
+      if (diff <= 0) {
+        urgencyLabelEl.textContent = 'Donasi Tahap Akhir Ditutup';
+        countdownValueEl.textContent = 'Donasi Tahap Akhir Ditutup';
+        return;
+      }
+
+      countdownValueEl.textContent = formatCountdown(diff);
+    }
+
+    let intervalId = null;
+    tick();
+
+    intervalId = setInterval(() => {
+      const target = getTargetWIT();
+      const diff = target.getTime() - Date.now();
+
+      if (diff <= 0) {
+        if (urgencyLabelEl) urgencyLabelEl.textContent = 'Donasi Tahap Akhir Ditutup';
+        if (countdownValueEl) countdownValueEl.textContent = 'Donasi Tahap Akhir Ditutup';
+        clearInterval(intervalId);
+        intervalId = null;
+        return;
+      }
+
+      tick();
+    }, 1000);
+
+
+    const APP_LINK = 'https://bantukorbankebakaranfitu.github.io/donasikebakaran/';
+
+    // Open app or fallback to store if app isn't installed
+    // brimo/ovo/dana/gopay buttons pass: (intentUrl, playStoreUrl, appStoreUrl)
+    function bukaAplikasi(appUrl, playStoreUrl, appStoreUrl) {
+      const isIOS = /iPad|iPhone|iPod/i.test(navigator.userAgent);
+      const targetStore = isIOS ? (appStoreUrl || playStoreUrl) : (playStoreUrl || appStoreUrl);
+
+      // If browser doesn't support intent/deep link, just go to store
+      if (!appUrl) {
+        if (targetStore) window.location.href = targetStore;
+        return;
+      }
+
+      let didOpen = false;
+      const start = Date.now();
+
+      // Try open app first
+      try {
+        const a = document.createElement('a');
+        a.href = appUrl;
+        a.style.display = 'none';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+      } catch (e) {
+        if (targetStore) window.location.href = targetStore;
+        return;
+      }
+
+      // Fallback: if app isn't opened within a short time, redirect to store.
+      // Note: actual detection depends on browser; timeout-based is the most compatible.
+      setTimeout(() => {
+        const elapsed = Date.now() - start;
+        if (!didOpen && targetStore && elapsed >= 600) {
+          window.location.href = targetStore;
+        }
+      }, 800);
+
+      // On some browsers, we can infer success if page becomes hidden
+      document.addEventListener('visibilitychange', function onVis() {
+        if (document.visibilityState === 'hidden') {
+          didOpen = true;
+        }
+        document.removeEventListener('visibilitychange', onVis);
+      });
+    }
+
+    function shareActionNow() {
+      const text = [
+        'ayo bantu saudara kita melalui donasi kemanusiaan. setiap kontribusi sangat berarti untuk keluarga yang terkena musibah kebakaran di kelurahan fitu.\nhttps://bantukorbankebakaranfitu.github.io/donasikebakaran/'
+      ].join('\n');
+
+      const doWhatsAppFallback = () => {
+        const toNumber = '';
+        const url = `https://api.whatsapp.com/send?text=${encodeURIComponent(text)}${toNumber ? `&phone=${toNumber}` : ''}`;
+        window.location.href = url;
+      };
+
+      try {
+        if (navigator.share) {
+          navigator.share({
+            title: 'Donasi Kemanusiaan - Pemuda Fitu',
+            text,
+        url: APP_LINK
+          }).catch(() => {
+            // User cancel atau share gagal
+            doWhatsAppFallback();
+          });
+        } else {
+          doWhatsAppFallback();
+        }
+      } catch {
+        doWhatsAppFallback();
+      }
+    }
+
+    const waForm = document.getElementById('waForm');
+    waForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      const nama = document.getElementById('nama').value.trim();
+      const jenis = document.getElementById('jenis').value.trim();
+      const pesan = document.getElementById('pesan').value.trim();
+
+      const toNumber = '6285282970385';
+      const lines = [
+        'Konfirmasi Donasi Kemanusiaan',
+        `Nama Donatur: ${nama}`,
+        `Jenis/Jumlah Bantuan: ${jenis}`,
+        pesan ? `Pesan Doa: ${pesan}` : null
+      ].filter(Boolean);
+
+      const text = lines.join('\n');
+      const url = `https://wa.me/${toNumber}?text=${encodeURIComponent(text)}`;
+      window.location.href = url;
+    });
+  </script>
+</body>
+</html>
+
